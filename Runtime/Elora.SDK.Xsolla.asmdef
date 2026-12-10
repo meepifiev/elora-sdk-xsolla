@@ -1,0 +1,19 @@
+{
+    "name": "Elora.SDK.Xsolla",
+    "rootNamespace": "Elora.SDK.Xsolla",
+    "references": [
+        "Elora.SDK"
+    ],
+    "includePlatforms": [
+        "Editor",
+        "WebGL"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

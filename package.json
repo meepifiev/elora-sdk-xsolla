@@ -1,0 +1,23 @@
+{
+  "name": "com.elora.sdk.xsolla",
+  "displayName": "Elora SDK Xsolla",
+  "version": "0.0.1",
+  "unity": "2021.3",
+  "description": "Xsolla payments for Elora SDK on CrazyGames: a payments provider that works through the usual EloraSDK.Payments API.",
+  "author": {
+    "name": "Elora Entertainment",
+    "url": "https://github.com/meepifiev/elora-sdk-xsolla"
+  },
+  "documentationUrl": "https://meepifiev.github.io/elora-sdk/",
+  "changelogUrl": "https://github.com/meepifiev/elora-sdk-xsolla/blob/main/CHANGELOG.md",
+  "license": "MIT",
+  "licensesUrl": "https://github.com/meepifiev/elora-sdk-xsolla/blob/main/LICENSE.md",
+  "keywords": [
+    "xsolla",
+    "payments",
+    "webgl",
+    "crazygames",
+    "elorasdk"
+  ],
+  "dependencies": {}
+}
